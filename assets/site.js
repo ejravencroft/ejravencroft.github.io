@@ -39,3 +39,36 @@ if (header && !document.body.classList.contains("interior")) {
 document.querySelectorAll("[data-year]").forEach((element) => {
   element.textContent = new Date().getFullYear();
 });
+
+const readerForm = document.querySelector("[data-reader-form]");
+
+if (readerForm) {
+  const status = readerForm.querySelector("[data-form-status]");
+  const submitButton = readerForm.querySelector('button[type="submit"]');
+
+  readerForm.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    submitButton.disabled = true;
+    status.className = "form-status";
+    status.textContent = "Sending your note…";
+
+    try {
+      const response = await fetch(readerForm.action, {
+        method: "POST",
+        body: new FormData(readerForm),
+        headers: { Accept: "application/json" },
+      });
+
+      if (!response.ok) throw new Error("Submission failed");
+
+      readerForm.reset();
+      status.classList.add("is-success");
+      status.textContent = "Thank you. Your note has been received for review.";
+    } catch (error) {
+      status.classList.add("is-error");
+      status.textContent = "Your note could not be sent. Please try again, or email ej@ejravencroft.com.";
+    } finally {
+      submitButton.disabled = false;
+    }
+  });
+}

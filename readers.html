@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="The Readers' Room: notes and impressions from readers of E. J. Ravencroft's Manor novels.">
+    <meta name="theme-color" content="#0b0b0c">
+    <title>Readers' Room | E. J. Ravencroft</title>
+    <link rel="icon" type="image/png" sizes="64x64" href="assets/ejr-quill-favicon.png">
+    <link rel="stylesheet" href="assets/styles.css?v=20261129-2">
+    <script src="assets/site.js?v=20261129" defer></script>
+  </head>
+  <body class="interior">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header" data-header>
+      <a class="wordmark" href="index.html" aria-label="E. J. Ravencroft, home"><span>E. J. Ravencroft</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle><span class="nav-toggle-label">Menu</span><span class="nav-toggle-lines" aria-hidden="true"></span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary" data-nav>
+        <a href="index.html">Home</a><a href="books.html">Books</a><a href="about.html">About</a><a href="news.html">News</a><a href="readers.html" aria-current="page">Readers</a><a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <header class="page-heading shell readers-heading">
+        <img class="brand-emblem" src="assets/ejr-quill-standalone.png" width="150" height="150" alt="EJR quill trademark motif">
+        <p class="eyebrow">From beyond the page</p>
+        <h1>Readers&rsquo; Room</h1>
+        <p class="page-deck">Notes, impressions and correspondence from readers of <cite>The Manor</cite> novels.</p>
+      </header>
+
+      <section class="reader-notes shell" aria-labelledby="reader-notes-heading">
+        <p class="section-number" aria-hidden="true">01</p>
+        <div>
+          <p class="eyebrow">Reader correspondence</p>
+          <h2 class="content-heading" id="reader-notes-heading">The room is newly opened.</h2>
+          <p>Selected reader notes will appear here as they arrive. Every submission is reviewed before publication, and nothing is posted automatically.</p>
+        </div>
+      </section>
+
+      <section class="reader-contribution shell" aria-labelledby="reader-contribution-heading">
+        <div class="reader-form-intro">
+          <p class="section-number" aria-hidden="true">02</p>
+          <p class="eyebrow">Leave a note</p>
+          <h2 class="content-heading" id="reader-contribution-heading">Write from the other side of the story.</h2>
+          <p>Share an impression, a favourite moment or a question raised by the books. Please avoid major spoilers and personal information.</p>
+          <p>Submissions are considered for publication in the Readers&rsquo; Room. They may be lightly edited for spelling, clarity or length. Your email address is used only to verify your note and will never be published.</p>
+        </div>
+
+        <form class="reader-form" action="https://formspree.io/f/xppdeowo" method="post" data-reader-form>
+          <div class="form-field">
+            <label for="reader-name">Display name <span aria-hidden="true">*</span></label>
+            <input id="reader-name" name="display_name" type="text" autocomplete="name" maxlength="60" required>
+          </div>
+
+          <div class="form-field">
+            <label for="reader-location">Location <span class="optional">Optional</span></label>
+            <input id="reader-location" name="location" type="text" autocomplete="address-level2" maxlength="80" placeholder="City, region or country">
+          </div>
+
+          <div class="form-field">
+            <label for="reader-email">Email address <span aria-hidden="true">*</span></label>
+            <input id="reader-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+            <p class="field-note">For verification only. Your email will not be published.</p>
+          </div>
+
+          <div class="form-field">
+            <label for="reader-book">Which book did you read? <span aria-hidden="true">*</span></label>
+            <select id="reader-book" name="book" required>
+              <option value="">Choose a book</option>
+              <option value="The Second Daughter">The Second Daughter</option>
+              <option value="The Last Roman">The Last Roman</option>
+              <option value="Both Manor novels">Both Manor novels</option>
+            </select>
+          </div>
+
+          <div class="form-field form-field-wide">
+            <label for="reader-comment">Your note <span aria-hidden="true">*</span></label>
+            <textarea id="reader-comment" name="comment" rows="9" minlength="20" maxlength="1200" required></textarea>
+            <p class="field-note">Between 20 and 1,200 characters. Please keep it suitable for a general audience.</p>
+          </div>
+
+          <div class="form-field form-field-wide consent-field">
+            <input id="reader-consent" name="permission_to_publish" type="checkbox" value="Yes" required>
+            <label for="reader-consent">I wrote this note and give E. J. Ravencroft permission to publish it on this website, with light editing if needed. <span aria-hidden="true">*</span></label>
+          </div>
+
+          <input class="form-trap" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <input type="hidden" name="submission_type" value="Readers' Room note">
+
+          <div class="form-actions form-field-wide">
+            <button class="form-submit" type="submit">Submit for review <span aria-hidden="true">&#8594;</span></button>
+            <p class="form-status" role="status" aria-live="polite" data-form-status></p>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer shell">
+      <a class="footer-name" href="index.html">E. J. Ravencroft</a><p>Historical fiction from the shadows of the past.</p><a href="mailto:ej@ejravencroft.com">ej@ejravencroft.com</a><p class="copyright">&copy; <span data-year></span> E. J. Ravencroft</p>
+    </footer>
+    <script data-goatcounter="https://ejravencroft.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+  </body>
+</html>
